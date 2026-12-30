@@ -1,0 +1,43 @@
+{
+  "niche": "Professional Pest Management",
+  "tone": "Reliable, hygienic, authoritative",
+  "tagline": "Effective pest control for a safer, healthier home.",
+  "primary_hex": "#064e3b",
+  "secondary_hex": "#475569",
+  "accent_hex": "#e11d48",
+  "surface_hex": "#f8fafc",
+  "ink_hex": "#0f172a",
+  "heading_font": "Outfit",
+  "body_font": "Inter",
+  "border_radius": "rounded-xl",
+  "shadow_style": "shadow-md shadow-slate-200",
+  "brand_initials": "SC",
+  "services": [
+    {
+      "name": "Residential Pest Control",
+      "short": "Comprehensive treatment for common household pests like ants, spiders, and roaches.",
+      "benefit": "Enjoy a pest-free sanctuary for your family."
+    },
+    {
+      "name": "Termite Management",
+      "short": "Specialized inspection and chemical barrier treatments to prevent structural damage.",
+      "benefit": "Protect your property investment from wood-destroying insects."
+    },
+    {
+      "name": "Rodent Exclusion",
+      "short": "Strategic trapping and sealing of entry points to eliminate rat and mice infestations.",
+      "benefit": "Keep your premises sanitary and rodent-free."
+    },
+    {
+      "name": "Commercial Pest Services",
+      "short": "Tailored maintenance plans for businesses to maintain health and safety standards.",
+      "benefit": "Maintain a professional and hygienic business environment."
+    },
+    {
+      "name": "Cockroach Eradication",
+      "short": "Targeted gel baiting and spraying to eliminate nests and prevent recurrence.",
+      "benefit": "Ensure a clean and disease-free kitchen space."
+    }
+  ],
+  "business_hours": "Mon - Sat: By Appointment / Call for Hours"
+}
